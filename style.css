@@ -1,0 +1,65 @@
+/* Reset & base */
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #ffb3b3, #ffd6d6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card */
+.container {
+  background: white;
+  padding: 50px 60px;
+  border-radius: 20px;
+  text-align: center;
+  width: 420px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+h1 {
+  margin-bottom: 40px;
+}
+
+/* Buttons wrapper */
+.buttons {
+  position: relative;
+  width: 320px;
+  height: 80px;
+  margin: 0 auto;
+}
+
+/* Buttons (LOCKED SIZE – no resize ever) */
+.buttons button {
+  position: absolute;
+  width: 140px;
+  height: 50px;
+  font-size: 18px;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+}
+
+/* Yes button */
+#yes {
+  background-color: #ff4d6d;
+  color: white;
+  left: 0;
+  top: 15px;
+}
+
+/* No button */
+#no {
+  background-color: #d3d3d3;
+  right: 0;
+  top: 15px;
+}
+
+/* Message */
+#message {
+  margin-top: 30px;
+  font-size: 22px;
+  color: #ff4d6d;
+}
